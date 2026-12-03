@@ -18,8 +18,6 @@ I am a final-year Computer Engineering student at Kütahya Dumlupınar Universit
 
 **Engineering focus:** Cloud infrastructure · DevOps · Backend systems · System architecture
 
-<img src="./assets/highlights.svg" width="100%" alt="Approximately 200 cloud training participants, 5 universities, 3 competition awards" />
-
 <img src="./assets/divider.svg" width="100%" alt="" />
 
 ## Featured Projects
@@ -64,8 +62,6 @@ I am a final-year Computer Engineering student at Kütahya Dumlupınar Universit
 ## Awards & Achievements
 
 <img src="./assets/awards.svg" width="100%" alt="1st Place — BTK &amp; Huawei R&amp;D Coding Marathon 2025; 2nd Place — Huawei Developer Competition Europe 2025; 2nd Place — Hamilik Okulu Foundation Idea Marathon" />
-
-**Certifications:** HCCDA – Tech Essentials · HCCDA – AI
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
