@@ -69,17 +69,11 @@ I am a final-year Computer Engineering student at Kütahya Dumlupınar Universit
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
-## GitHub Activity
-
-[View my contributions and repositories](https://github.com/beytullahatasoy?tab=overview)
-
-<!-- Optional: enable the contribution snake using the instructions in KURULUM.txt. -->
-
-<img src="./assets/divider.svg" width="100%" alt="" />
-
 <div align="center">
 
 **Building reliable and scalable systems.**
+
+[View GitHub activity](https://github.com/beytullahatasoy?tab=overview#js-contribution-activity) · [Explore repositories](https://github.com/beytullahatasoy?tab=repositories)
 
 <a href="https://beytullahatasoy.github.io/my_portfolio/"><img src="./assets/portfolio-button.svg" width="250" alt="Visit My Personal Website" /></a>
 
