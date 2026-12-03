@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://beytullahatasoy.github.io/my_portfolio/"><img src="./assets/hero.svg" width="100%" alt="Beytullah Atasoy — Cloud &amp; Backend Engineer, final-year Computer Engineering student" /></a>
+<a href="https://beytullahatasoy.github.io/my_portfolio/"><img src="./assets/hero.gif" width="100%" alt="Beytullah Atasoy — Cloud &amp; Backend Engineer, final-year Computer Engineering student" /></a>
 
 <a href="https://beytullahatasoy.github.io/my_portfolio/"><img src="./assets/portfolio-button.svg" width="250" alt="Explore My Portfolio" /></a>
 
